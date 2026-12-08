@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Fast Service</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_requests">Requests</string>
+    <string name="nav_notifications">Alerts</string>
+    <string name="nav_profile">Profile</string>
+    <string name="welcome_headline">Home Services Made Easy</string>
+    <string name="welcome_subtitle">Book verified plumbers, electricians, AC technicians, carpenters, and cleaners with upfront pricing and fast doorstep arrival.</string>
+    <string name="get_started">Get Started</string>
+</resources>
